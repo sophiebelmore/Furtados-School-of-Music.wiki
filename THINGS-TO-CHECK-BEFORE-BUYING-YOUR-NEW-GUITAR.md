@@ -1,0 +1,19 @@
+
+The Music Trades Association reports that global guitar sales increased by 9.5% from 2019 to $17.2 billion in 2020. Of this amount, the US was in charge of $4.4 billion, an increase of 10.7% from the prior year. As people look for new ways to pass the time and express their creativity, this rise is anticipated to continue in the years to come, with the global guitar market likely to reach $19.9 billion by 2025.
+
+It's always a lot of fun to shop for a new guitar, whether it's your first or your tenth. Musical instruments should be handled with care. You can only do a little research before making a purchase, whether it's reading online reviews or polling your friends. Knowing what to look for is crucial before making the buy. The type and quality of the materials used, the action of the strings, the playability and feel of the guitar, and the music it creates are all things to look into when purchasing your instrument. Understanding these standards can help you obtain the best guitar for your money. Here are a few essential factors to consider when looking for a new guitar.
+
+**THE BODY**
+A guitar's body typically draws your attention initially when you look at it. Regarding the body of your new guitar, there are several things to look for. Keep an eye out for any damage or wear and tear indications, such as dents or scratches. Verify the integrity and condition of each piece of hardware. Make sure the finish is pleasing to the eye as well. Finally, consider the guitar's weight before [guitar lessons price](https://furtadosschoolofmusic.com/guitar-classes-for-beginners-to-professionals/) because it may impact how comfortable it is to play. You might prefer a lighter instrument to avoid getting exhausted from holding your instrument up for extended periods when performing live.
+
+Additionally, consider the guitar's shape and decide if you like it visually. Does the shape appeal to you? Do you have room to hold it comfortably?
+
+**THE NECK**
+The neck should unquestionably be at the top of your list of things to inspect before purchasing your new guitar. The guitar's component joins the body to the headstock and contributes to the sound you want. The thickness, shape, and materials used affect your playing style and intended tone. Additionally, you should check the neck for straightness and any lumps or faults that can limit your ability to play.
+Also, consider whether you desire a deeper profile or a thinner neck. You'll be more equipped to choose the ideal neck for your needs in [furtados guitar classes](https://furtadosschoolofmusic.com/guitar-classes-for-beginners-to-professionals/) if you take the time to become familiar with the many sorts of necks.
+
+**THE FRETBOARD**
+The fretboard is among the most crucial things to look for when purchasing a new guitar. When playing chords and notes on a guitar, the fretboard is the area where your fingers are pressed. There should be no sharp edges on the frets, a consistent radius throughout the fretboard, clear marks, and consistent action across the fretboard. Keep an eye out for any wear or damage symptoms as well. It should be simple to produce a clear tone and enjoyable to play a decent fretboard. The material of the fretboard should also be appropriate for the style of music you plan to perform in furtados guitar classes.
+
+**SUMMARY**
+Almost every guitarist who has ever played has claimed that they were immediately drawn to something in their first instrument, but they were never able to pinpoint what. Even if you play three guitars of the same model, you will still hear variances between them all since every guitar is unique. When you buy a guitar, it should feel good in your hands and be simple to move your fret hand around.
